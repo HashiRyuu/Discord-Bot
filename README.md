@@ -25,7 +25,7 @@ Create `songs/` and `downloads/` locally. The original script requires at least 
 
 ## Development status
 
-This repository preserves the original learning project. Syntax was checked, but the bot has not been connected to Discord or tested end-to-end. Before deployment, review member-event signatures, empty-library startup, playback state, blocking network calls, attachment path handling, message logging, and unrestricted direct-message/mention commands. Disable or restrict potentially disruptive commands and apply rate limits and consent controls. Do not deploy the original script unchanged on a public server.
+I tested KUSA as part of this learning project. The bot also passed a Python syntax check. Before deployment, review member-event signatures, empty-library startup, playback state, blocking network calls, attachment path handling, message logging, and unrestricted direct-message/mention commands. Disable or restrict potentially disruptive commands and apply rate limits and consent controls. Do not deploy the original script unchanged on a public server.
 
 ## Engineering concepts
 
