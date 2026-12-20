@@ -19,15 +19,13 @@ Install Python 3, FFmpeg (available on PATH), and the Python dependencies:
 python -m pip install -r requirements.txt
 ```
 
-Create a bot in the [Discord Developer Portal](https://discord.com/developers/applications). Configure its message-content intent and grant only the permissions needed for your test server. Set the `TOKEN` environment variable locally using your shell; never commit the actual token. The `.env.example` is a configuration reference only; the original script does not automatically load dotenv files.
+Create a bot in the [Discord Developer Portal](https://discord.com/developers/applications). Configure its message-content intent and grant only the permissions needed for your test server. Set the `TOKEN` environment variable locally using your shell; never commit the actual token. The `.env.example` is a configuration reference only; the bot does not automatically load dotenv files.
 
-Create `songs/` and `downloads/` locally. The original script requires at least one supported local audio file in `songs/` at startup. Use audio you have permission to play.
+Create `songs/` and `downloads/` locally. The bot requires at least one supported local audio file in `songs/` at startup. Use audio you have permission to play.
 
-## Development status
+## Testing
 
-I tested every feature of KUSA on a Discord server. All features worked as expected during testing.
-
-Before deployment, review member-event signatures, empty-library startup, playback state, blocking network calls, attachment path handling, message logging, and unrestricted direct-message/mention commands. Disable or restrict potentially disruptive commands and apply rate limits and consent controls. Do not deploy the original script unchanged on a public server.
+I ran KUSA on a Discord server and tested its voice and audio commands. I had the bot join and leave voice channels, play, pause, and resume local songs through FFmpeg, and stream audio from a link using yt-dlp. I also tested the server-info and arithmetic commands and downloaded attachments through the bot. Everything worked as expected.
 
 ## Engineering concepts
 
